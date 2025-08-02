@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Makeup Arts - Gallery</title>
+    <meta name="description" content="Explore our stunning makeup gallery featuring bridal looks, party makeup, and professional transformations.">
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <nav class="main-nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="This is a loga.png" alt="Makeup Arts Logo"/>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="gellery.html" class="active">Gallery</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Gallery Hero Section -->
+    <section class="hero gallery-hero">
+        <div class="hero-content">
+            <h1>Our Makeup Gallery</h1>
+            <p class="hero-subtitle">Discover our stunning transformations and creative looks</p>
+            <p class="hero-description">From bridal elegance to party glam, explore our portfolio of beautiful makeup artistry that brings out your natural beauty.</p>
+        </div>
+    </section>
+
+    <!-- Gallery Categories -->
+    <section class="gallery-categories">
+        <div class="container">
+            <h2>Browse by Category</h2>
+            <div class="category-buttons">
+                <button class="category-btn active" onclick="filterGallery('all')">All Looks</button>
+                <button class="category-btn" onclick="filterGallery('bridal')">Bridal</button>
+                <button class="category-btn" onclick="filterGallery('party')">Party</button>
+                <button class="category-btn" onclick="filterGallery('professional')">Professional</button>
+                <button class="category-btn" onclick="filterGallery('natural')">Natural</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Gallery -->
+    <section class="main-gallery">
+        <div class="container">
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Bridal Looks -->
+                <div class="gallery-item" data-category="bridal">
+                    <img src="1aad.jpeg" alt="Elegant Bridal Makeup Look" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Elegant Bridal</h3>
+                        <p>Classic bridal beauty with soft, romantic tones</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="bridal">
+                    <img src="2aad.jpeg" alt="Modern Bridal Makeup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Modern Bridal</h3>
+                        <p>Contemporary bridal look with sophisticated elegance</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="party">
+                    <img src="3aad.jpeg" alt="Glamorous Party Makeup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Party Glam</h3>
+                        <p>Stunning party look with bold, vibrant colors</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="professional">
+                    <img src="4aad.jpeg" alt="Professional Makeup Look" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Professional</h3>
+                        <p>Polished professional makeup for the workplace</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="bridal">
+                    <img src="5aad.jpeg" alt="Romantic Bridal Makeup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Romantic Bridal</h3>
+                        <p>Soft and romantic bridal transformation</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="party">
+                    <img src="6aad.jpeg" alt="Evening Party Makeup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Evening Glam</h3>
+                        <p>Dramatic evening makeup for special occasions</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="natural">
+                    <img src="7aad.jpeg" alt="Natural Makeup Look" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Natural Beauty</h3>
+                        <p>Enhance your natural features with subtle makeup</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="party">
+                    <img src="8aad.jpeg" alt="Festive Party Makeup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Festive Look</h3>
+                        <p>Celebratory makeup perfect for special events</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="professional">
+                    <img src="9aad.jpeg" alt="Business Professional Makeup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Business Professional</h3>
+                        <p>Confident and polished look for business settings</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="bridal">
+                    <img src="10aad.jpeg" alt="Classic Bridal Makeup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Classic Bridal</h3>
+                        <p>Timeless bridal beauty that never goes out of style</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="party">
+                    <img src="11aad.jpeg" alt="Celebration Makeup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Celebration Ready</h3>
+                        <p>Perfect makeup for any celebration or party</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="natural">
+                    <img src="12aad.jpeg" alt="Minimalist Makeup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Minimalist Beauty</h3>
+                        <p>Less is more - beautiful minimalist makeup</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="bridal">
+                    <img src="13aad.jpeg" alt="Elegant Wedding Makeup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Elegant Wedding</h3>
+                        <p>Sophisticated wedding makeup with timeless appeal</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="party">
+                    <img src="14aad.jpeg" alt="Night Out Makeup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Night Out</h3>
+                        <p>Stunning makeup perfect for a night on the town</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="professional">
+                    <img src="15aad.jpeg" alt="Corporate Makeup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Corporate Look</h3>
+                        <p>Professional makeup for corporate environments</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="natural">
+                    <img src="16aad.jpeg" alt="Everyday Natural Makeup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Everyday Natural</h3>
+                        <p>Perfect for daily wear - natural and fresh</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="bridal">
+                    <img src="17aad.jpeg" alt="Modern Wedding Makeup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Modern Wedding</h3>
+                        <p>Contemporary wedding makeup with a fresh twist</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="party">
+                    <img src="18aad.jpeg" alt="Special Event Makeup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Special Event</h3>
+                        <p>Makeup that makes you the center of attention</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="professional">
+                    <img src="19aad.jpeg" alt="Executive Makeup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Executive Style</h3>
+                        <p>Confident and powerful makeup for leaders</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="natural">
+                    <img src="20aad.jpeg" alt="Fresh Natural Look" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Fresh & Natural</h3>
+                        <p>Radiant natural makeup that enhances your beauty</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="bridal">
+                    <img src="21aad.jpeg" alt="Traditional Bridal" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Traditional Bridal</h3>
+                        <p>Traditional bridal makeup with cultural elements</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="party">
+                    <img src="22aad.jpeg" alt="Glamorous Event Makeup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Glamorous Event</h3>
+                        <p>Red carpet ready makeup for glamorous events</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Info -->
+    <section class="gallery-info">
+        <div class="container">
+            <h2>About Our Gallery</h2>
+            <p>Our gallery showcases the diverse range of makeup styles and techniques we offer. From natural everyday looks to glamorous special occasion makeup, each image represents our commitment to enhancing your natural beauty and creating looks that make you feel confident and beautiful.</p>
+            
+            <div class="gallery-stats">
+                <div class="stat">
+                    <h3>22+</h3>
+                    <p>Unique Looks</p>
+                </div>
+                <div class="stat">
+                    <h3>5</h3>
+                    <p>Categories</p>
+                </div>
+                <div class="stat">
+                    <h3>100%</h3>
+                    <p>Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <h2>Ready to Create Your Perfect Look?</h2>
+        <p>Book a consultation with our expert makeup artists and let us bring your vision to life!</p>
+        <div class="cta-buttons">
+            <button onclick="location.href='contact.html'" class="btn-primary">Book Consultation</button>
+            <button onclick="location.href='service.html'" class="btn-secondary">View Services</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Makeup Arts</h3>
+                <p>Professional beauty services for every occasion</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="gellery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p>📞 (555) 123-4567</p>
+                <p>📧 info@makeuparts.com</p>
+                <p>📍 123 Beauty Street, City</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Makeup Arts. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Gallery Filtering -->
+    <script>
+        function filterGallery(category) {
+            const items = document.querySelectorAll('.gallery-item');
+            const buttons = document.querySelectorAll('.category-btn');
+            
+            // Remove active class from all buttons
+            buttons.forEach(btn => btn.classList.remove('active'));
+            
+            // Add active class to clicked button
+            event.target.classList.add('active');
+            
+            // Show/hide items based on category
+            items.forEach(item => {
+                if (category === 'all' || item.dataset.category === category) {
+                    item.style.display = 'block';
+                    item.style.animation = 'fadeIn 0.5s ease-in';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
